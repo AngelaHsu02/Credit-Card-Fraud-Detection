@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scipy
+scikit-learn
+imbalanced-learn
+xgboost
+yellowbrick
+tqdm
+tensorflow
+jupyter

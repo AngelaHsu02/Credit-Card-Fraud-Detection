@@ -1,0 +1,22 @@
+# Whitelist: ignore everything, then allow only what is needed to reproduce the analysis
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/*.ipynb
+!/信用卡盜刷偵測系統_v3.pdf
+
+!/Colab Notebooks/
+/Colab Notebooks/*
+!/Colab Notebooks/*.ipynb
+
+# Keep the empty data folder layout so users know where to place the Kaggle CSVs
+!/data/
+/data/*
+!/data/fraud_transaction/
+/data/fraud_transaction/*
+!/data/fraud_transaction/.gitkeep
+
+# Never commit
+*.csv
+.ipynb_checkpoints/
