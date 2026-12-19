@@ -45,8 +45,6 @@ Scores for the **fraud class only**, on the test set.
 - Resampling and weighting mostly trade precision for recall. For tree models they barely move F1.
 - Undersampling catches the most fraud, but most of its alerts are false.
 
-> **About the report:** [the slides](信用卡盜刷偵測系統_v3.pdf) give 98% recall for the final ensemble. That model was fitted on the test labels and scored on the same rows (`ML_Resample_SMOTE.ipynb`), so it is not a valid test result and is left out here. The F1 of 0.90 in the slides is the average over both classes.
-
 ## What the data says
 
 - Fraud amounts are much larger: a median of about $397, against $47 for normal transactions.
