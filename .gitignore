@@ -3,6 +3,10 @@
 !/.gitignore
 !/README.md
 !/requirements.txt
+
+!/experiments/
+/experiments/*
+!/experiments/*.py
 !/*.ipynb
 !/信用卡盜刷偵測系統_v3.pdf
 
